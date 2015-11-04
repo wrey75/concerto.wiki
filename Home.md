@@ -24,7 +24,7 @@ Even this is not mandatory, we rely on some out-of-the-box libraries to quickly 
 
 ## My first application
 
-If you want to create an application, you should inherit from the [BasicApplication](https://github.com/wrey75/concerto/blob/master/src/BasicApplication.php) class. This class included many stuff linked to a real application. A chapter shows you how to use this class and how to interoperate with the rest of the library.
+If you want to create an application, you should inherit from the [BasicApplication](https://github.com/wrey75/concerto/blob/master/src/BasicApplication.php) class. This class included many stuff linked to a real application. See [this page](A-simple-application) to understand how to use this class and how to interoperate with the rest of the library.
 
 # The `std` class.
 
